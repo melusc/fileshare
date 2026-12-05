@@ -7,10 +7,10 @@
 		"prettier": "^3.10.1"
 	},
 	"engines": {
-		"node": "^26.13.1"
+		"node": "^26.14.0"
 	},
 	"name": "@lusc/fileshare",
-	"packageManager": "pnpm@12.21.0",
+	"packageManager": "pnpm@12.26.0",
 	"private": true,
 	"scripts": {
 		"build": "pnpm -r build",
