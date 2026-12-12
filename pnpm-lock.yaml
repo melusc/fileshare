@@ -200,8 +200,8 @@ importers:
         specifier: workspace:^
         version: link:../frontend
       helmet:
-        specifier: ^8.3.0
-        version: 8.3.0
+        specifier: ^9.0.0
+        version: 9.0.0
       ip:
         specifier: ^2.0.1
         version: 2.0.1
@@ -1259,9 +1259,9 @@ packages:
     engines: {node: '>=22'}
     hasBin: true
 
-  helmet@8.3.0:
-    resolution: {integrity: sha512-Qgpiaws3Sm30Av8Eah6sjMCZZwjlBu+E68rhpCWBshY1lb09HtLwj5GviX0OyQIn+ulUS0iX0AxN5n3tLZzz1w==}
-    engines: {node: '>=18.0.0'}
+  helmet@9.0.0:
+    resolution: {integrity: sha512-qUB7OsI+3U0xCSYLJZE10TwIwG+I87WtJYUhSc/A/uEiWMYW8y425Ey8OODnZXm+P8WCr8qdtWEMHnH2D/bgfg==}
+    engines: {node: '>=22.0.0'}
 
   hookified@1.15.1:
     resolution: {integrity: sha512-MvG/clsADq1GPM2KGo2nyfaWVyn9naPiXrqIe4jYjXNZQt238kWyOGrsyc/DmRAQ+Re6yeo6yX/yoNCG5KAEVg==}
@@ -2718,7 +2718,7 @@ snapshots:
 
   he@2.0.0: {}
 
-  helmet@8.3.0: {}
+  helmet@9.0.0: {}
 
   hookified@1.15.1: {}
 
