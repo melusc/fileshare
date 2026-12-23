@@ -3,17 +3,17 @@
 		"he": "^2.0.0"
 	},
 	"devDependencies": {
-		"@lusc/eslint-config": "^22.0.0",
+		"@lusc/eslint-config": "^22.1.0",
 		"@lusc/tsconfig": "^8.0.0",
 		"@types/he": "^1.2.3",
-		"@types/node": "^26.6.6",
+		"@types/node": "^26.6.12",
 		"esbuild": "^0.28.2",
-		"eslint": "^10.15.0",
+		"eslint": "^10.17.0",
 		"types": "workspace:^",
 		"typescript": "^6.0.3"
 	},
 	"engines": {
-		"node": "^26.13.1"
+		"node": "^26.15.1"
 	},
 	"exports": {
 		".": "./dist/index.js",
